@@ -40,7 +40,7 @@ async function Login() {
 // ================== Cadastrar ==================
 async function Cadastrar() {
     const url = "https://johnp3ter.pythonanywhere.com/cadastro";
-    const cadastroForm = document.getElementById("cadastro");
+    const cadastroForm = document.getElementById("caixaCadastro");
 
     const email = cadastroForm.querySelector('input[placeholder="Email"]').value;
     const senha = cadastroForm.querySelector('input[placeholder="Senha"]').value;
